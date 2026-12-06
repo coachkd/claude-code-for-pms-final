@@ -146,3 +146,16 @@ Items on a numbered release are "locked"; changes go through Product
   of 4.2 are still Q3 commitments; (2) expect noise tickets from filter
   persistence; (3) write the missing description of how Dispatch decides
   who gets pinged.
+- The only written account of routing is the code in
+  `00-rook/code/dispatch-routing/` (config.py holds the weights). 4.2 moved
+  proximity 0.45→0.60, recent acceptance 0.40→0.25; capability 0.15.
+- Code differs from the Glossary: missed and turned-down pings get the same
+  −0.12 penalty (taken earns +0.08); availability only filters the list, it
+  isn't scored; the acceptance score never recovers on its own (2019 TODO).
+- Working explanation (from code only, not yet checked against data): after
+  4.2 nearby responders who keep turning jobs down outrank reliable ones
+  ~25 min away, so reliable responders' phones go quiet; the 60s wait adds
+  misses that also cost score. This is Marcus's 14 Aug question.
+- Open: test this and Priya's "seasonal" claim against the rook-database
+  (pings before/after 12 Aug, prior Augusts, whether missed vs. turned down
+  is stored separately).

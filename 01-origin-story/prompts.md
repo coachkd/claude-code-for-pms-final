@@ -23,6 +23,28 @@ Module 6 this file is a prompt library built from your own questions.
 
 ### 1.
 
+* Who is on the team, and what does each person do?
+
 ### 2.
 
+* What does Rook Dispatch do, and for whom?
+
 ### 3.
+
+What is rook?
+
+### 4.
+
+Why masked?
+
+### 5.
+
+* What did your predecessor leave you?
+
+### 6.
+
+* What is written down about how things work?
+
+### 7.
+
+yes, connect it to what happened after 4.2
