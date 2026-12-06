@@ -48,3 +48,27 @@ Why masked?
 ### 7.
 
 yes, connect it to what happened after 4.2
+
+### 8.
+
+Well, I want to go back.  What doesn't line up with the documentations you've reviewed?
+
+### 9.
+
+What would you do to reconcile these differences
+
+### 10.
+
+check it against the data
+
+### 11.
+
+What's the rule I can apply here?  Howwould I explain it to a new teammate
+
+### 12.
+
+how will I test this new rule
+
+### 13.
+
+What question would I ask

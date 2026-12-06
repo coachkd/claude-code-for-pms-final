@@ -172,3 +172,13 @@ Items on a numbered release are "locked"; changes go through Product
 - Side finding: travel estimates are road-based, so flyers (Vesper, The
   Gale) are estimated ~5x too far (Vesper→Greenway 77 vs 13 min). 4.2's
   heavier proximity weight makes this worse. Raise with Wen.
+- Docs vs. reality gaps to settle with Helen: Availability Confidence
+  (committed for 4.2, never shipped or mentioned), Bulk Callout (brief says
+  unstarted, 4.1 says shipped), roadmap still owned by Priya.
+- Working rule I adopted: "Every explanation is a guess until the data
+  agrees. Then check who's behind the average." Before checking, write the
+  claim, what we'd expect to see if true, and where to look.
+- Open claims to test next: are the four responders recovering (pings per
+  week since 12 Aug)? Are flyers losing callouts to the travel estimate?
+  Do filter tickets fade? Ask Wen whether answer times are logged and
+  whether the acceptance score should recover.
