@@ -152,10 +152,23 @@ Items on a numbered release are "locked"; changes go through Product
 - Code differs from the Glossary: missed and turned-down pings get the same
   −0.12 penalty (taken earns +0.08); availability only filters the list, it
   isn't scored; the acceptance score never recovers on its own (2019 TODO).
-- Working explanation (from code only, not yet checked against data): after
-  4.2 nearby responders who keep turning jobs down outrank reliable ones
-  ~25 min away, so reliable responders' phones go quiet; the 60s wait adds
-  misses that also cost score. This is Marcus's 14 Aug question.
-- Open: test this and Priya's "seasonal" claim against the rook-database
-  (pings before/after 12 Aug, prior Augusts, whether missed vs. turned down
-  is stored separately).
+- Checked against rook-database (data covers 29 Jun–6 Sep 2026 only):
+  acceptance 75–78% every week through 3–9 Aug, then 54% the week of 12 Aug
+  (misses 1 on 11 Aug → 7 on 12 Aug → 12 on 13 Aug), recovering to 73% by
+  31 Aug. Not seasonal within this data; prior Augusts aren't in it.
+- Four previously reliable responders collapsed after 4.2: Vesper (Aunt
+  Dot), The Undertow (Desmond Okafor), Farlight (Linda Pruitt), Meteor Mite
+  (Kip). Pings/week ~12–14 → ~3–5; their missed share 3% → 59%. The other
+  twelve got more pings. Likely loop: miss at 60s → same penalty as a
+  turn-down → no recovery → fewer pings. Answer times aren't stored, so the
+  60–90s link is unproven.
+- My earlier code-only theory (nearby decliners jump the queue) did not
+  hold up in the data; Marcus's question still needs Wen's answer.
+- Tickets: Undertow 4→17, Farlight 3→16 (both "phone never goes off", then
+  "gone before I could answer"). Vesper and Meteor Mite have no tickets, so
+  ticket counts understate the problem. Callouts nobody took: 5.5% → 11%.
+- The database stores missed and turned down separately; only the code
+  lumps them together.
+- Side finding: travel estimates are road-based, so flyers (Vesper, The
+  Gale) are estimated ~5x too far (Vesper→Greenway 77 vs 13 min). 4.2's
+  heavier proximity weight makes this worse. Raise with Wen.
