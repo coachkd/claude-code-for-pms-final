@@ -182,3 +182,14 @@ Items on a numbered release are "locked"; changes go through Product
   week since 12 Aug)? Are flyers losing callouts to the travel estimate?
   Do filter tickets fade? Ask Wen whether answer times are logged and
   whether the acceptance score should recover.
+- Module 2 (interviews + tickets): two linked complaints since 4.2, "gone
+  before I could answer" (~15 tickets, 11 responders, first on release day
+  12 Aug) and "phone never goes off" (~30 tickets, mostly The Undertow and
+  Farlight). Twice they meet: first ping after days of silence, then missed.
+  No turn-down tickets since 12 Aug; distance complaints (6 before) stopped.
+- Interviews (Sofia, 2–5 Sep, console research) and tickets cover almost
+  different responders; only Captain Vantage is in both (#3051). Dot, Kip and
+  Halloran filed nothing about 4.2. Nearly all 4.2 tickets are open, unanswered.
+- To check in Module 3: Ashgrove (~10→7) and Halfmoon (~11→8) report drops,
+  which conflicts with "the other twelve got more pings"; is The Gale
+  overloaded; did mid-reach losses really start 12 Aug (Ambrose says earlier).
